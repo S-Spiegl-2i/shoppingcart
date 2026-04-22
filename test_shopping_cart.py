@@ -5,7 +5,6 @@ from shopping_cart import ShoppingCart
 #without paramameterization: 
 
 def shoppingCart():
-    """Provides a ShoppingCart instance."""
     return ShoppingCart()
 
 def test_new_cart_is_empty(shoppingCart):
