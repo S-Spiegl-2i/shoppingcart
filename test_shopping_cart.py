@@ -2,7 +2,7 @@ import pytest
 from shopping_cart import ShoppingCart
 @pytest.fixture
 
-#without paramameterization:
+#without paramameterization: 
 
 def shoppingCart():
     """Provides a ShoppingCart instance."""
@@ -29,7 +29,7 @@ def test_total_calculation(shoppingCart):
     "price, total", 
     [
     ([5, 25], 30),
-    ([10, 20, 30], 60),
+    ([1, 2, 3], 6),
     ([0, 0, 0], 0),
     ([15], 15)
 ],
